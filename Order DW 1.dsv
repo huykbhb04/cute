@@ -1,0 +1,845 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d1bf7182-58c3-46c2-934e-6d6e82ac977e" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Order DW 1</ID>
+  <Name>Order DW 1</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Order DW 1</DataSourceID>
+  <Schema>
+    <xs:schema id="Order_x0020_DW_x0020_1" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Order_x0020_DW_x0020_1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="14e94b93-c614-4009-9da6-4d192ecfb253">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Cuboid_DH_Apex" msprop:DbTableName="Cuboid_DH_Apex" msprop:FriendlyName="Cuboid_DH_Apex" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="8967ae26-b072-4e59-b3d1-f69cbcf6937e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="f213939a-d26a-497c-ac7b-7000dc3fd4bc" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="075cd7a7-8375-47ad-8388-479efd85af1b" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Base" msprop:DbTableName="Cuboid_DH_Base" msprop:FriendlyName="Cuboid_DH_Base" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="d7be5849-6da8-40c3-8d17-f5723416ee00">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="8d24459c-c265-4ad4-b5a4-bb2e85994402" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="0976d1cd-f364-416d-b1f0-4e0e4b0fab77" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="c18fa442-8f63-44f6-943b-7c8aa28e3927" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="d8f4f1be-c263-422b-b671-4ef91f66a7ed" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="b8344bcf-4276-42c6-9fe0-e0b8d0ab777c" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="c156d024-a5fe-460d-a486-df4e7053243a" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_CuaHang" msprop:DbTableName="Cuboid_DH_CuaHang" msprop:FriendlyName="Cuboid_DH_CuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="45dc6e3b-b5b4-4a15-a5bf-6eaa69dcf19a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="46cd72f1-305b-418e-be1d-eaa13a647e7f" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="d395f4ee-a4a8-429d-b8a0-493b41ec6e32" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="596963e8-e5ca-4e2a-a2b0-695544fcc9cc" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_CuaHang_MatHang" msprop:DbTableName="Cuboid_DH_CuaHang_MatHang" msprop:FriendlyName="Cuboid_DH_CuaHang_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="3e64692e-2073-420d-91cd-234828c60cb1">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="ac3d81ec-4a53-4643-98bc-9f0a86a693b6" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="eac40af7-eed7-465e-8d07-ad32fc827452" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="7ac9f1c6-a6a5-478e-a24b-cf85ade935bd" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="a19d7c81-bedb-4521-90f0-cd839d6c22fc" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_KhachHang" msprop:DbTableName="Cuboid_DH_KhachHang" msprop:FriendlyName="Cuboid_DH_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="21338717-fc0f-4e85-81c7-69ad549d40da">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="de46ffd9-5f5e-4e4a-8722-f4115f2d6794" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="36bdf03a-dc40-4ecd-b5b3-b3b0aab3e1d6" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="31ff6664-f100-4064-aa45-8c7cf53f9be5" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_KhachHang_CuaHang" msprop:DbTableName="Cuboid_DH_KhachHang_CuaHang" msprop:FriendlyName="Cuboid_DH_KhachHang_CuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ac002198-e72f-4453-bd46-7d63481b1607">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="31f37fa4-7f77-4be7-b620-7431854ce341" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="bc37576a-f828-4c22-8bc9-d119d5e0da37" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="020845e9-44e5-4bd8-afcc-00de0e5c025f" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="283e9fc8-ad6f-435c-9145-dadd079205f1" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_KhachHang_CuaHang_MatHang" msprop:DbTableName="Cuboid_DH_KhachHang_CuaHang_MatHang" msprop:FriendlyName="Cuboid_DH_KhachHang_CuaHang_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="eac1e1c4-ebe9-475d-96f3-012f2362f8e0">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="c1171fa3-f170-4562-86a4-589e6327ee2c" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="cd02f19c-28c8-454f-8787-01199799fd94" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="1574d7cc-1e34-45b6-a19a-b7d21f7f028d" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="6f67d7c5-decc-4704-be96-e3f4b447b56b" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="2265cb81-78ee-4e4f-90c3-3f3ef3d54468" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_KhachHang_Loai" msprop:DbTableName="Cuboid_DH_KhachHang_Loai" msprop:FriendlyName="Cuboid_DH_KhachHang_Loai" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="c3eb193e-ef60-48f3-9c8c-de5d5182257c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="LoaiKhachHang" msprop:FriendlyName="LoaiKhachHang" msprop:DbColumnName="LoaiKhachHang" msprop:design-time-name="d10e8ea9-6136-4513-9994-0b3b6ff816b1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="0bdf2076-067c-4a64-a259-4f9f68d1e33e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="4fd78c8b-6fbc-487a-8e90-46cf3f93564a" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_KhachHang_MaKH" msprop:DbTableName="Cuboid_DH_KhachHang_MaKH" msprop:FriendlyName="Cuboid_DH_KhachHang_MaKH" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="8c1b8162-f440-4743-9b9c-fb7acdb4011e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="d4783d72-4124-4988-87b6-ab88a75ac6db" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="59123657-cbd9-4d92-9d6d-ddcb3b041bc4" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="9d591096-faf2-46d7-ab1e-59b1f4967fe7" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_KhachHang_MatHang" msprop:DbTableName="Cuboid_DH_KhachHang_MatHang" msprop:FriendlyName="Cuboid_DH_KhachHang_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4ec64e52-7703-450c-899a-8a2084866f78">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="3e25948f-fb4a-4aff-b43f-3c3681191b0b" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="37ef8113-6bf8-4ba9-b78a-bfed80fcbc4e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="ef6969d4-8e70-46fd-beb9-c5ca90dd6b19" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="9492fa09-afdd-4b4b-9b98-56b783a8e177" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_MatHang" msprop:DbTableName="Cuboid_DH_MatHang" msprop:FriendlyName="Cuboid_DH_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="d70e20a4-ca76-4a90-8107-c2db0b64d529">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="add3a305-a312-49d1-a85c-bbfee5999929" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="17698ce7-2370-4448-8762-559182ac2ef5" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="3d6b07a2-d780-441d-8c6a-a25d92ff98eb" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_MatHang_MaMH" msprop:DbTableName="Cuboid_DH_MatHang_MaMH" msprop:FriendlyName="Cuboid_DH_MatHang_MaMH" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4340ed66-bc32-49bb-8259-443baf9c71e5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaMH" msprop:FriendlyName="MaMH" msprop:DbColumnName="MaMH" msprop:design-time-name="c2452c24-8317-4a4c-ae66-68f0c595dbc0" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="17f5fa11-e80e-436d-8aa4-3ba87800cf06" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="a9f78350-ec1b-475f-b75f-0d854c5fce1c" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_Bang" msprop:DbTableName="Cuboid_DH_Store_Bang" msprop:FriendlyName="Cuboid_DH_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0945070b-1cef-453e-a349-4612ad2dc91c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="094a3f66-e8ea-47cd-b8ca-97033c6986b9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="35074ed6-056a-4c4d-868e-5fd2d124a62b" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="4e4e0eff-1551-45c2-97c7-01734241d842" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_Bang_KhachHang" msprop:DbTableName="Cuboid_DH_Store_Bang_KhachHang" msprop:FriendlyName="Cuboid_DH_Store_Bang_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b4e2b9fb-caac-402c-8e6a-8dc1e048c9e0">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="b13239f5-439a-4866-97c0-8ce933fc9022" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="cde2f01b-f711-41f2-a194-3bacca442821" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="64e1bda6-0dba-4832-8b11-2d4637205272" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="0348c46d-2449-43f6-9dcb-30ee9e088113" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_MaCuaHang" msprop:DbTableName="Cuboid_DH_Store_MaCuaHang" msprop:FriendlyName="Cuboid_DH_Store_MaCuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a2cfcea0-b99f-4f66-aa57-4780b97dd7a4">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="9989cde6-95c7-44ec-9987-40220235cb0e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="c236090a-d0f4-494f-9bb2-e00ee83a7bcf" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="7e261b8c-9ddd-443c-9417-0726ae3b7c5d" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_MaCuaHang_KhachHang" msprop:DbTableName="Cuboid_DH_Store_MaCuaHang_KhachHang" msprop:FriendlyName="Cuboid_DH_Store_MaCuaHang_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="853553cf-67a2-4b1d-a147-a022b2c76bd9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="8e74db9d-67fb-47fa-a899-55637476df31" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="92e322c9-043d-4d85-88ff-81c54821eabc" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="798a5161-f7b0-4353-8f26-6ffd02104275" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="66fade63-cfef-4b63-b52f-8a7fc19d0ddd" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_MaThanhPho" msprop:DbTableName="Cuboid_DH_Store_MaThanhPho" msprop:FriendlyName="Cuboid_DH_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="5d7b6883-6f7c-4345-b2e0-c3a98d26294c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="78a87f84-6112-43ba-a7f4-b42164a03c87" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="ee5c3e4d-c95e-4669-bcbd-e1ca57db657e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="56a09816-c027-4143-9a46-1c0895a0556a" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_MaThanhPho_KhachHang" msprop:DbTableName="Cuboid_DH_Store_MaThanhPho_KhachHang" msprop:FriendlyName="Cuboid_DH_Store_MaThanhPho_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="8958d268-aa7f-44e4-b0b7-dab0890e45f0">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="b74c45b6-bbd0-41da-9f5d-b1874747781c" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="565e0ec6-1a74-4a97-becc-4c12234b7a58" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="36cd2c64-2d01-4d29-8358-47e094299e5e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="7b51234b-8842-4d97-811c-91f06526ceb1" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Store_MaThanhPho_LoaiKhachHang" msprop:DbTableName="Cuboid_DH_Store_MaThanhPho_LoaiKhachHang" msprop:FriendlyName="Cuboid_DH_Store_MaThanhPho_LoaiKhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="cf071e36-a665-4ea4-ac87-86d7430e7a0b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="0d13b357-5c5e-4e53-9c1d-702d21f69fd6" type="xs:int" minOccurs="0" />
+                  <xs:element name="LoaiKhachHang" msprop:FriendlyName="LoaiKhachHang" msprop:DbColumnName="LoaiKhachHang" msprop:design-time-name="826e8925-7edb-4209-8198-242dccbaeacf" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="64420cae-2186-41bd-849c-75d5b6aaa979" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="b48912c1-df75-4976-a4b1-2aa8543e0502" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian" msprop:DbTableName="Cuboid_DH_ThoiGian" msprop:FriendlyName="Cuboid_DH_ThoiGian" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="347ef62d-c641-4f72-bed7-d9ed39a1103f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="1d260fe2-7d70-4e41-952d-2fcc9cf3f85e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="f0328669-ce35-4328-98df-0cbbd7d51ff6" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="202e9c44-ec3d-40f8-9aa7-3d382e9446cf" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian_CuaHang" msprop:DbTableName="Cuboid_DH_ThoiGian_CuaHang" msprop:FriendlyName="Cuboid_DH_ThoiGian_CuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a2767ef6-8d6b-4c1c-a868-f9d8916277fb">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="3587c8c9-c4f3-480e-9698-b8fe82043349" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="b5d8c7f5-ba2f-41d8-8c9d-1fbf176b8047" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="39e6a596-4034-4665-8e6d-76e6af5f938d" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="9157bba7-127e-4987-bcb2-5a78e3134d89" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian_CuaHang_MatHang" msprop:DbTableName="Cuboid_DH_ThoiGian_CuaHang_MatHang" msprop:FriendlyName="Cuboid_DH_ThoiGian_CuaHang_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ae94b7d1-bc4d-464f-92f7-899f8f1c7c16">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="3b035304-b955-40cf-af32-cf530da50268" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="14bb925c-09f1-4c02-beaa-852888fa2717" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="2eba418e-dda4-4124-9d9d-3f233f686975" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="5224a2a7-afab-4951-ae5d-d6da429bd254" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="70c7a28e-0289-4959-a0d7-7dd9b236cf0d" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian_KhachHang" msprop:DbTableName="Cuboid_DH_ThoiGian_KhachHang" msprop:FriendlyName="Cuboid_DH_ThoiGian_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="808355e1-e3fa-4280-a627-f5ea2fbc6bc9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="3a8e1304-1730-44e1-bf44-498a69022dd2" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="7d506318-b783-439e-bdf3-f93411546448" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="f74dbe4f-3e4d-49df-91e5-c48b0c839e12" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="ed6d552b-a2c0-4f4d-bfe0-560d761071e6" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian_KhachHang_CuaHang" msprop:DbTableName="Cuboid_DH_ThoiGian_KhachHang_CuaHang" msprop:FriendlyName="Cuboid_DH_ThoiGian_KhachHang_CuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="2d5dff84-3af3-49dd-b2d4-6e92c072886f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="08f44396-0098-4586-8758-42f17b5b63ee" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="ec3dc691-aea0-4381-b4e3-0f675e584993" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="e445ff0f-5ff5-4662-95fb-1d48429a2bd7" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="d169407e-9e29-47bc-9719-ec462e5e3047" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="ea7ff5cf-8d7a-40c7-b1ac-75d396eaca9e" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang" msprop:DbTableName="Cuboid_DH_ThoiGian_KhachHang_MatHang" msprop:FriendlyName="Cuboid_DH_ThoiGian_KhachHang_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="44d4aa4e-6c54-4d78-a405-efc2c846128b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="7bf0d507-8121-430a-851d-7a5ff3e321be" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_KhachHang" msprop:FriendlyName="ID_KhachHang" msprop:DbColumnName="ID_KhachHang" msprop:design-time-name="3f18fa05-6bc4-40da-82cb-2e99ede0a148" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="22592be2-7e2b-4676-b318-a2e34b81beb5" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="08788804-76b2-40ee-a423-1db1c9d445ad" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="ddac448a-cd00-421c-a261-52553ca17d22" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_ThoiGian_MatHang" msprop:DbTableName="Cuboid_DH_ThoiGian_MatHang" msprop:FriendlyName="Cuboid_DH_ThoiGian_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0828355c-2f37-4ce7-bfd6-f9047c422c17">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="5255dbff-d86a-4f76-aa1b-c9c43d89bfe4" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="d440f32e-15fe-49da-b987-415b64d31c02" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="744eefe7-be1b-4025-8996-e9958185ef34" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="86b355ff-2d0a-4e06-a1e5-5dfae7ab60d4" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_FullDate" msprop:DbTableName="Cuboid_DH_Time_FullDate" msprop:FriendlyName="Cuboid_DH_Time_FullDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ee5968da-5f4a-4ced-a639-fb3f8853cf09">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="40b08cef-8656-4970-b1ac-5b6f90ade77d" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="a77cfeac-7904-4a9f-bfd5-dae43da365c7" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="b966214e-96a5-4732-ac6f-7f0e051f1474" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_FullDate_KhachHang" msprop:DbTableName="Cuboid_DH_Time_FullDate_KhachHang" msprop:FriendlyName="Cuboid_DH_Time_FullDate_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="2f96b20d-7b9d-4234-a860-3b6561e3d4ea">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="33b91663-1711-45b8-b410-f4a62694a220" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="999f02b8-8506-46d4-8f11-c0935fc321dd" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="28dc29fc-dd20-490e-b8fe-3096914446b8" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="81ee6297-5f28-4648-9f6c-0286191732ee" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_FullDate_Store_MaCuaHang" msprop:DbTableName="Cuboid_DH_Time_FullDate_Store_MaCuaHang" msprop:FriendlyName="Cuboid_DH_Time_FullDate_Store_MaCuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="af15b3f3-8b90-4f68-aa14-6d87ec469a5a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="cc8873d0-f54a-4c93-88b8-42b829e94445" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="580e43a9-a74e-446b-ba16-f5ad9cc90b82" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="ca75c486-db77-43ea-a671-a64873ccecf0" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="1b9098df-b4de-4272-852b-e0c7112f7885" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_FullDate_Store_MaCuaHang_KhachHang" msprop:DbTableName="Cuboid_DH_Time_FullDate_Store_MaCuaHang_KhachHang" msprop:FriendlyName="Cuboid_DH_Time_FullDate_Store_MaCuaHang_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="1051c1b9-bbd4-4123-bd2b-86f997bbe1ad">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="1feaa248-3e2c-46c5-9b53-33180ef78b3a" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="e7764ac6-0220-46f8-a790-2f876179cb09" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="a8233e31-65f4-44d3-8b74-1d39511f8ff2" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="f5ec4dbb-bd68-460b-ab1b-98a8aa018909" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="20c282fb-5a21-43ff-8068-4282ff86efcd" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Nam" msprop:DbTableName="Cuboid_DH_Time_Nam" msprop:FriendlyName="Cuboid_DH_Time_Nam" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="9678c9a4-29bc-4ae9-b3b2-32f07e5ecdbb">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="bc596959-64cc-4b88-9303-589a24e56ccb" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="a6bc2c4e-3fa6-4ede-ab88-332a16c2b1d3" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="2654b5f1-5947-4589-8c49-3d41c77bcae1" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Nam_KhachHang" msprop:DbTableName="Cuboid_DH_Time_Nam_KhachHang" msprop:FriendlyName="Cuboid_DH_Time_Nam_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4fff58c1-d909-467a-9020-051b1e125e9e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="8d3f0d69-b224-4629-b891-527de64ac2bc" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="b0018800-bf4b-494e-87ed-e76a1b15ca3b" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="6eb71ae5-d4ae-4874-9b8b-81cca9a26b06" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="d320ef1b-3664-4e59-8411-f5c12ca47845" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Nam_LoaiKhachHang" msprop:DbTableName="Cuboid_DH_Time_Nam_LoaiKhachHang" msprop:FriendlyName="Cuboid_DH_Time_Nam_LoaiKhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="98078e8c-e17a-4259-a3d0-f54e7ed56673">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="2d89c486-9926-4a45-9e81-fb2c7d848ffd" type="xs:int" minOccurs="0" />
+                  <xs:element name="LoaiKhachHang" msprop:FriendlyName="LoaiKhachHang" msprop:DbColumnName="LoaiKhachHang" msprop:design-time-name="fce1f4e0-d3f4-43f3-96ab-54133b268260" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="4e5645be-a0a0-40ed-abac-2b858c176ccd" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="bb07f750-123b-4a23-ae33-a07a1ca924e1" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Nam_Store_Bang" msprop:DbTableName="Cuboid_DH_Time_Nam_Store_Bang" msprop:FriendlyName="Cuboid_DH_Time_Nam_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="298e4bef-e855-447e-889c-78cb052fcfb9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="b9c5630f-519e-425a-a59b-7d6c2a9aad7b" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="342beb8c-8a3d-4ba5-a223-32b064f2d9b2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="63b5e754-805f-4783-857f-2bd78de0b9ab" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="69a465b7-cb33-4b4c-9da6-6512db32933f" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Nam_Store_Bang_LoaiKhachHang" msprop:DbTableName="Cuboid_DH_Time_Nam_Store_Bang_LoaiKhachHang" msprop:FriendlyName="Cuboid_DH_Time_Nam_Store_Bang_LoaiKhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="24b8c8ab-8f35-4d63-84fc-2760a08fd421">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="135465a5-20cf-4258-9ca8-901feaeaf689" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="d819f844-0c3d-48c4-adc6-a35661ee8d6f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="LoaiKhachHang" msprop:FriendlyName="LoaiKhachHang" msprop:DbColumnName="LoaiKhachHang" msprop:design-time-name="a480d0fe-77b8-4826-84c1-528b13797aa4" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="5478eb0a-7b2d-4a2c-93c3-74e22efa637c" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="6469fb27-e85c-400e-9846-aaa8c743efc1" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Nam_Store_MaThanhPho" msprop:DbTableName="Cuboid_DH_Time_Nam_Store_MaThanhPho" msprop:FriendlyName="Cuboid_DH_Time_Nam_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b967b572-4d17-415b-943b-7ac886d1cec7">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="c5d0a738-a2d2-435f-8ed6-67eeea219c18" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="4ac3904c-ccfe-4bdc-92da-d4fc1284fb6c" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="20df2542-46e0-4d12-8d55-8468625591bb" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="86fdc000-de81-40e0-90f9-3670e4883176" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Ngay" msprop:DbTableName="Cuboid_DH_Time_Ngay" msprop:FriendlyName="Cuboid_DH_Time_Ngay" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="fe1bb3e4-ff97-41df-9deb-178fb2574bc2">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="2b0ff190-8d4e-4627-8979-169fd1fdfe85" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="bef73041-3a20-4243-8cc6-d921af73bc8e" type="xs:int" minOccurs="0" />
+                  <xs:element name="Ngay" msprop:FriendlyName="Ngay" msprop:DbColumnName="Ngay" msprop:design-time-name="fdecf64d-a721-4677-8f95-5c683c895e02" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="412f5f9a-f570-4c47-8e47-2be97a54270b" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="235f1f4c-941f-4ec1-95f0-831524e8df6f" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Ngay_KhachHang" msprop:DbTableName="Cuboid_DH_Time_Ngay_KhachHang" msprop:FriendlyName="Cuboid_DH_Time_Ngay_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="21ed691f-27e5-469e-87b9-bd669718d5df">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="d91fa3c7-50f2-4b70-9923-421d514b3343" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="e264325c-f43e-4a20-8644-5f2a7bbc22d5" type="xs:int" minOccurs="0" />
+                  <xs:element name="Ngay" msprop:FriendlyName="Ngay" msprop:DbColumnName="Ngay" msprop:design-time-name="cd5c5b54-1bb8-4ad1-8f40-2362dd3a3306" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="8696c82d-2e75-4ef9-a8e6-46f9e89fcef6" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="96ae415e-6bef-4e7e-88f9-a0ae2add9613" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="0ec6ee00-39b2-4d63-8241-9d371a1255d8" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Ngay_Store_MaCuaHang" msprop:DbTableName="Cuboid_DH_Time_Ngay_Store_MaCuaHang" msprop:FriendlyName="Cuboid_DH_Time_Ngay_Store_MaCuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="890f7820-a8af-43c8-ad92-5ca7874a639a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="56905404-36c6-42d4-ba9b-8badbb984a7d" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="3f1adab2-f49b-490d-b90d-7302f38b3fb6" type="xs:int" minOccurs="0" />
+                  <xs:element name="Ngay" msprop:FriendlyName="Ngay" msprop:DbColumnName="Ngay" msprop:design-time-name="e6ee01b8-214c-4f20-896d-f6c843fdd14e" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="1d9b849b-d94c-48d5-92b1-8086fc8997dd" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="50c1f65b-d8de-4b5d-b0f3-bf4a226d8b6a" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="5108a221-21e7-43bb-99e6-2df3e382a982" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Quy" msprop:DbTableName="Cuboid_DH_Time_Quy" msprop:FriendlyName="Cuboid_DH_Time_Quy" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="50f47601-07d8-4bc4-a7e5-ed980113e535">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="324be252-921b-4771-aa56-0e9cbdb3da8c" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="e536944a-a444-4bdb-91ad-d8742cc6af3f" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="8a7a8cba-7748-4935-be91-622463e52052" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="2667ec0d-7db9-4df9-8619-177055a97db2" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Quy_KhachHang" msprop:DbTableName="Cuboid_DH_Time_Quy_KhachHang" msprop:FriendlyName="Cuboid_DH_Time_Quy_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0f8b8dac-ce35-4a35-abcf-fe6f3b49632b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="9b83e55d-9d38-4960-99cd-c1b2b19462ce" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="0f69f07c-77a1-4327-b9ba-e8abaaf6c951" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="100d5d29-4f86-473a-aca2-c7fda4bed496" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="11676d64-05fe-4432-a782-d9125932dfb7" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="7790b507-790d-46c7-8ca1-eb5943fb39c4" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Quy_Store_Bang" msprop:DbTableName="Cuboid_DH_Time_Quy_Store_Bang" msprop:FriendlyName="Cuboid_DH_Time_Quy_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="5ee8b1e2-5250-4dde-9ad5-52ddcec425ed">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="c3f663e0-c2d1-4e00-8d07-d24fe3343a79" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="644b8a01-0c25-49fa-ba9e-e8bd17fd344a" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="d353c16c-505f-4e06-a443-e1ae2a47df4d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="6d046c7f-8e4a-4ccd-b3ef-962208dd81c7" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="d431831c-1968-450e-9e11-b6d899ca4979" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Quy_Store_MaThanhPho" msprop:DbTableName="Cuboid_DH_Time_Quy_Store_MaThanhPho" msprop:FriendlyName="Cuboid_DH_Time_Quy_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a7268604-4c3d-4bc1-a420-358e500b7152">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="9390d635-b172-4188-a442-c17de7acfa73" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="3104942f-6dc9-40fa-8d4e-2e0212965d33" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="f31feb28-8485-4b47-bd61-5ed28abcb1c1" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="b2ced038-e569-4c45-b9cb-149be3748c37" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="fd8ad029-555a-4b31-b932-d780fab1e3f9" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Thang" msprop:DbTableName="Cuboid_DH_Time_Thang" msprop:FriendlyName="Cuboid_DH_Time_Thang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="936a5b8c-09bf-48e6-b8f2-b55c21a53d9f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="4906daf6-2d43-485f-b507-bdf4ee6908ba" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="e6f4b270-8aff-424d-9dc5-b799ad58aef9" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="e6bef66e-68e8-42ce-b1f9-327efe8f0011" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="05554a9e-e726-45f3-a72e-0355801e7eec" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Thang_KhachHang" msprop:DbTableName="Cuboid_DH_Time_Thang_KhachHang" msprop:FriendlyName="Cuboid_DH_Time_Thang_KhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="83fdf74c-ca0f-4a2f-b9c1-225bc9c0b8fd">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="d97e446b-cb8b-4e3d-bce3-f3830d21fae2" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="0331bdbc-4f76-4ce1-b2df-136d97dd2ddb" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaKH" msprop:FriendlyName="MaKH" msprop:DbColumnName="MaKH" msprop:design-time-name="62720b9d-7faa-4e36-98c2-ae5f27a11300" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="bd324689-f4cd-4fe1-b1f2-e72c65c60262" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="1694e3ac-bbb3-4789-9006-d90c7774fc4e" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Thang_Store_Bang" msprop:DbTableName="Cuboid_DH_Time_Thang_Store_Bang" msprop:FriendlyName="Cuboid_DH_Time_Thang_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="70177a62-1033-4cf2-8831-c5d4706d05db">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="d8a4797f-d87d-48f7-b62d-414f0e38f25a" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="dc58ef6b-57e8-4ec7-9249-43f1e666c094" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="c811425d-b6f1-4649-b0a6-7a0dd62e2913" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="f8a24f87-c067-44c3-90db-694b2cc6e75d" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="4ab1d3f8-54cf-440f-a730-2dab2e9a542f" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Thang_Store_MaThanhPho" msprop:DbTableName="Cuboid_DH_Time_Thang_Store_MaThanhPho" msprop:FriendlyName="Cuboid_DH_Time_Thang_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="aa66e048-1a78-49a5-8885-65bd2b5df266">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="539bef0d-7683-42dd-b207-cc46f238cb42" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="f1448284-5a6e-49e5-a627-1c2b8fe61647" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="2c77bdfc-909f-4b89-87a4-f634444e6d87" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="64110bba-018c-49b4-a7fc-f79130bed5f4" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="c908cfb7-74c8-4b1f-95b9-f0c237e4ef26" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_DH_Time_Thang_Store_MaThanhPho_LoaiKhachHang" msprop:DbTableName="Cuboid_DH_Time_Thang_Store_MaThanhPho_LoaiKhachHang" msprop:FriendlyName="Cuboid_DH_Time_Thang_Store_MaThanhPho_LoaiKhachHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="fc617bc1-04a8-4ebc-8f6d-164e473b0ff5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="a596f1e2-03a8-4138-97fd-67f60a704636" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="8e7ba871-769f-4bbf-9987-fa782ed7ecc4" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="e736fdc0-3db3-4f62-97d9-723101e60ef3" type="xs:int" minOccurs="0" />
+                  <xs:element name="LoaiKhachHang" msprop:FriendlyName="LoaiKhachHang" msprop:DbColumnName="LoaiKhachHang" msprop:design-time-name="905ecaf5-06c8-4936-8b48-d10f857daaca" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongDon" msprop:FriendlyName="TongDon" msprop:DbColumnName="TongDon" msprop:design-time-name="e4d0c3aa-6166-471b-a8da-0ad3f2d0a8ac" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongDoanhThu" msprop:FriendlyName="TongDoanhThu" msprop:DbColumnName="TongDoanhThu" msprop:design-time-name="8f4e39d3-19d9-415f-9e6f-c503ba21cf98" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Apex" msprop:DbTableName="Cuboid_TK_Apex" msprop:FriendlyName="Cuboid_TK_Apex" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e532ff4a-7313-47df-bd0d-8186d6e3ae3e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="dd29a729-b804-4266-b1a3-44ec7914bddf" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Base" msprop:DbTableName="Cuboid_TK_Base" msprop:FriendlyName="Cuboid_TK_Base" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4770d52e-0e7e-471e-a156-5d7358283e13">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="db10031b-16e4-4093-9550-ac6181c3cbc0" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="ccd7099b-0f33-44c1-97b1-b9e1a25e323e" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="97925a1b-9a6c-4974-83b0-1ab98742423b" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="772a7c9d-b9b1-4f4d-bf4d-75ea1d5dbbf7" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_CuaHang" msprop:DbTableName="Cuboid_TK_CuaHang" msprop:FriendlyName="Cuboid_TK_CuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b54a5d6c-01a5-4810-9b46-e8cc8dc114a7">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="4a90dfaf-c747-454f-834c-e78809e27d44" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="e2768846-9a20-421d-a2fc-dd0b8cf4ce0c" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_CuaHang_MatHang" msprop:DbTableName="Cuboid_TK_CuaHang_MatHang" msprop:FriendlyName="Cuboid_TK_CuaHang_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="9a7554b0-551d-42b1-ae4b-ec8b9b41266f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="ca71d5be-6e40-4f3d-9a61-138614bbb786" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="482297a0-8010-409b-b58f-629f435bab67" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="cc192a11-8d2b-4273-9a24-3a43b4b7802c" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_MatHang" msprop:DbTableName="Cuboid_TK_MatHang" msprop:FriendlyName="Cuboid_TK_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="7dcd39cd-7554-4851-8db6-e4b2b73e203b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="d125159d-8b71-4261-b6e2-b95458981e09" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="e94be09c-4d4c-44c2-87d8-36374671ddeb" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Store_Bang" msprop:DbTableName="Cuboid_TK_Store_Bang" msprop:FriendlyName="Cuboid_TK_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="d0cd7f59-7854-411a-825d-c24a227beae2">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="b300b2af-1539-4a87-8495-262958973f10" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="fbd963be-5580-4b2f-8f9a-15f38785f384" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Store_MaCuaHang" msprop:DbTableName="Cuboid_TK_Store_MaCuaHang" msprop:FriendlyName="Cuboid_TK_Store_MaCuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="7cf5c0bc-d0eb-4f5d-985d-d34a27a5b873">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="fa89af52-8444-4b86-a2c2-5411c18d210b" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="4f6a5807-1f72-4f2c-a089-ff0107b07f97" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Store_MaThanhPho" msprop:DbTableName="Cuboid_TK_Store_MaThanhPho" msprop:FriendlyName="Cuboid_TK_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b97c3269-614c-4b9c-bbfb-b612bcfe5a4d">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="2a435a20-0488-43f8-ac62-40c9e1af9d6f" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="d370e3f6-7d94-4459-a093-9ae064b00d60" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_ThoiGian" msprop:DbTableName="Cuboid_TK_ThoiGian" msprop:FriendlyName="Cuboid_TK_ThoiGian" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="fa2a8dd0-ec3e-454a-bf8e-939a924b5ce7">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="8476cdd4-94b7-48d1-859c-e73a57bc5512" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="17b3e308-b33e-4126-9218-490c8b8c62ef" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_ThoiGian_CuaHang" msprop:DbTableName="Cuboid_TK_ThoiGian_CuaHang" msprop:FriendlyName="Cuboid_TK_ThoiGian_CuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e7a9775c-5451-4991-bbcc-0b5733241c90">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="f26821f8-1328-4e7e-bc63-ca79d0a98739" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_CuaHang" msprop:FriendlyName="ID_CuaHang" msprop:DbColumnName="ID_CuaHang" msprop:design-time-name="2d1e7a9d-f230-48c4-9a85-ddd2aa48899e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="a6e7f0ff-18c9-4cd6-9d4a-a0bc4dd759ff" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_ThoiGian_MatHang" msprop:DbTableName="Cuboid_TK_ThoiGian_MatHang" msprop:FriendlyName="Cuboid_TK_ThoiGian_MatHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0a136577-c3a4-497a-a55b-539fcff9f13b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ID_ThoiGian" msprop:FriendlyName="ID_ThoiGian" msprop:DbColumnName="ID_ThoiGian" msprop:design-time-name="195ea633-9cd9-4395-bcfc-ac0bad3452d0" type="xs:int" minOccurs="0" />
+                  <xs:element name="ID_MatHang" msprop:FriendlyName="ID_MatHang" msprop:DbColumnName="ID_MatHang" msprop:design-time-name="713c3e65-a9e6-44b6-aa44-ecaca115d600" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="c2abb6a7-cdf8-4f4a-807a-258fad7e58f7" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_FullDate" msprop:DbTableName="Cuboid_TK_Time_FullDate" msprop:FriendlyName="Cuboid_TK_Time_FullDate" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="9682b370-d847-47dd-8162-439235240b36">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="fc6ba0f9-40ea-4598-bbe5-b5292e5bccba" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="9e29b8a5-d9b3-4b8f-9bd2-e57f95cf8b47" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_FullDate_Store_MaCuaHang" msprop:DbTableName="Cuboid_TK_Time_FullDate_Store_MaCuaHang" msprop:FriendlyName="Cuboid_TK_Time_FullDate_Store_MaCuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="067013db-42bf-4ffc-8e10-431ade9cfc8f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FullDate" msprop:FriendlyName="FullDate" msprop:DbColumnName="FullDate" msprop:design-time-name="314d0259-3dce-4a19-81e9-23816c415149" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="6c34a562-57c6-4e13-8ab8-cace05417d4d" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="97d03f6e-a36d-4c6e-9a40-8d18028bc424" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Nam" msprop:DbTableName="Cuboid_TK_Time_Nam" msprop:FriendlyName="Cuboid_TK_Time_Nam" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a99e5003-cd18-4938-bae2-7dafb4f7fe0f">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="8daea988-75a0-463e-8056-3c15868f16a2" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="27fa40de-df77-4552-826c-32c9f6aa01f0" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Nam_Store_Bang" msprop:DbTableName="Cuboid_TK_Time_Nam_Store_Bang" msprop:FriendlyName="Cuboid_TK_Time_Nam_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="276e9701-2dfa-4ef9-a569-12c6bff5bb9a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="3a0cafef-7494-49a7-a1f1-cce25c1e6960" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="c8e3d6db-70ee-4890-b7e2-e671e3afaa1a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="84750df1-88a5-4e2c-8acc-150cb23a19e9" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Nam_Store_MaThanhPho" msprop:DbTableName="Cuboid_TK_Time_Nam_Store_MaThanhPho" msprop:FriendlyName="Cuboid_TK_Time_Nam_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="fdf73c8e-4627-436e-88b1-1409ae7e0a4b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="c9679bd4-a33f-4c21-be7e-5b7c5e235d1a" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="88f4ee74-a107-419a-96f7-08f1b3feb3d1" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="9e8d7caf-a5d5-46b1-ac5d-d59b679497e5" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Ngay" msprop:DbTableName="Cuboid_TK_Time_Ngay" msprop:FriendlyName="Cuboid_TK_Time_Ngay" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="45888bcb-f809-48d4-bd30-97cac6f3716d">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="721ea55b-9e79-4eb9-9f27-7687040cca0b" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="8876b3ea-d8c9-4ffd-a8a8-2f4cd4177361" type="xs:int" minOccurs="0" />
+                  <xs:element name="Ngay" msprop:FriendlyName="Ngay" msprop:DbColumnName="Ngay" msprop:design-time-name="3b8ed585-1885-4025-9855-225b7f1b44d3" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="65a47be5-9ce6-415d-9fab-a4296ed725fa" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang" msprop:DbTableName="Cuboid_TK_Time_Ngay_Store_MaCuaHang" msprop:FriendlyName="Cuboid_TK_Time_Ngay_Store_MaCuaHang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="16b9641c-bfaa-44a5-a756-98a4c8bb0cd5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="febccfb9-2dec-4e0d-b8cc-7d9341cc8833" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="4a18deeb-736f-4e33-a6cb-83ab892e426b" type="xs:int" minOccurs="0" />
+                  <xs:element name="Ngay" msprop:FriendlyName="Ngay" msprop:DbColumnName="Ngay" msprop:design-time-name="ec89f52f-b6fe-4350-85fe-a2eef1fd61c3" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaCuaHang" msprop:FriendlyName="MaCuaHang" msprop:DbColumnName="MaCuaHang" msprop:design-time-name="ad70a4ed-2819-4d1d-9ac9-94415986db18" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="fb985b90-cdac-41d7-97b8-b0760804acdf" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Quy" msprop:DbTableName="Cuboid_TK_Time_Quy" msprop:FriendlyName="Cuboid_TK_Time_Quy" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="3c931634-914a-4de0-9a23-97f5973ca4fd">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="575221e7-8f7d-4f8e-a4d3-bee6182b6b76" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="70f47101-540c-49f7-b23a-eaae2c181b80" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="0f9a69d9-298c-4004-a3d5-a783e152e9a8" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Quy_Store_Bang" msprop:DbTableName="Cuboid_TK_Time_Quy_Store_Bang" msprop:FriendlyName="Cuboid_TK_Time_Quy_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="932f0c49-8c10-4a48-b976-00b608be066b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="9ea1a4ce-3e63-4322-bad7-5515679e6326" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="fb6689de-01ab-4ec4-a632-d0dbe6c8774c" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="56a96dac-6aaa-4941-9eac-70e0fed185b9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="da02b119-f9e1-490c-8034-dba156f10353" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Quy_Store_MaThanhPho" msprop:DbTableName="Cuboid_TK_Time_Quy_Store_MaThanhPho" msprop:FriendlyName="Cuboid_TK_Time_Quy_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="70caa331-0dfc-4ab8-96ec-bed97b41c12a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="bc80ec5d-8310-479e-a974-878d51ab6a1c" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quy" msprop:FriendlyName="Quy" msprop:DbColumnName="Quy" msprop:design-time-name="8b71443f-4d75-46d3-b9bf-e5d064a4aaa8" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="9cf049a6-2eec-4dd6-851a-cae920892ae0" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="330b9fdd-caab-448e-bbf2-01228562d4d2" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Thang" msprop:DbTableName="Cuboid_TK_Time_Thang" msprop:FriendlyName="Cuboid_TK_Time_Thang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="d33c0fbc-4498-412a-8260-459def4b4714">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="28dd4ed4-b82f-475e-865d-37a777f3e68a" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="5e4a213c-448e-4cd8-ac24-e7a720bafcef" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="0803951a-f002-4b51-93e2-aea94a5371df" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Thang_Store_Bang" msprop:DbTableName="Cuboid_TK_Time_Thang_Store_Bang" msprop:FriendlyName="Cuboid_TK_Time_Thang_Store_Bang" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="c18b066c-c313-4b71-b1a0-8014fccb0cb7">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="d0fdcf3a-469d-458f-8219-f534b48f268c" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="e5836483-0191-42c2-b419-09d05b8a9f2e" type="xs:int" minOccurs="0" />
+                  <xs:element name="Bang" msprop:FriendlyName="Bang" msprop:DbColumnName="Bang" msprop:design-time-name="fb1ffc1f-c427-4707-bd83-d7a04466202f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="d7371f96-f40d-4501-a393-42438f5896d5" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Cuboid_TK_Time_Thang_Store_MaThanhPho" msprop:DbTableName="Cuboid_TK_Time_Thang_Store_MaThanhPho" msprop:FriendlyName="Cuboid_TK_Time_Thang_Store_MaThanhPho" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="8e1ff358-f75a-4e19-a514-7c785bb26529">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Nam" msprop:FriendlyName="Nam" msprop:DbColumnName="Nam" msprop:design-time-name="a90d0a4a-2b91-4c63-b5d6-4aa62803bcde" type="xs:int" minOccurs="0" />
+                  <xs:element name="Thang" msprop:FriendlyName="Thang" msprop:DbColumnName="Thang" msprop:design-time-name="3e10a353-2631-45fd-ba25-bf69cb443841" type="xs:int" minOccurs="0" />
+                  <xs:element name="MaThanhPho" msprop:FriendlyName="MaThanhPho" msprop:DbColumnName="MaThanhPho" msprop:design-time-name="88442d59-43f0-4348-9847-0d7c4d9dc34e" type="xs:int" minOccurs="0" />
+                  <xs:element name="TongTon" msprop:FriendlyName="TongTon" msprop:DbColumnName="TongTon" msprop:design-time-name="36e4f375-afe3-4ad6-a5eb-22e676785e00" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+      </xs:element>
+    </xs:schema>
+    <Order_x0020_DW_x0020_1 xmlns="" />
+  </Schema>
+</DataSourceView>

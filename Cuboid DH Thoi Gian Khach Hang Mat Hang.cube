@@ -1,0 +1,190 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="2b2ba88c-dd51-4acd-a4ce-c3c7e8c0e231" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Order DW 1 21</ID>
+  <Name>Cuboid DH Thoi Gian Khach Hang Mat Hang</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-13765" scrolltop="-6509" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="30798" y="16166" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Cuboid_DH_ThoiGian_KhachHang_MatHang" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3228" height="3149" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00009c0c00004d0c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-13765</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6509</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="db0b1979-fbea-41b1-96db-9ff32a3ac246">
+      <ID>Cuboid DH Thoi Gian Khach Hang Mat Hang</ID>
+      <Name>Cuboid DH Thoi Gian Khach Hang Mat Hang</Name>
+      <DimensionID>Cuboid DH Thoi Gian Khach Hang Mat Hang</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c6b840b3-85ba-4227-a1c0-fccf5de69357">
+          <AttributeID>ID Thoi Gian</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="c2aa47d9-8e60-457e-9689-eba0d8399d26">
+      <ID>Cuboid DH Thoi Gian Khach Hang Mat Hang</ID>
+      <Name>Cuboid DH Thoi Gian Khach Hang Mat Hang</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="d15a2462-18e3-4311-8fb8-2697eaa3fe87">
+          <ID>ID Thoi Gian</ID>
+          <Name>ID Thoi Gian</Name>
+          <Source dwd:design-time-name="09472766-b9f3-493f-a398-bcf3bc7afa98">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="be093a59-42b5-417d-8ce1-c34be8c80178">
+              <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+              <ColumnID>ID_ThoiGian</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ef094753-d249-4038-a3d3-535294f84b02">
+          <ID>ID Khach Hang</ID>
+          <Name>ID Khach Hang</Name>
+          <Source dwd:design-time-name="8de86dd4-c8d6-458c-a257-a098a0f3c91c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="05ccbd30-a165-4f63-9cb6-7bdbc641ba98">
+              <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+              <ColumnID>ID_KhachHang</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9e6e52b7-d0eb-4a0a-b696-2081be3ad6b5">
+          <ID>ID Mat Hang</ID>
+          <Name>ID Mat Hang</Name>
+          <Source dwd:design-time-name="57fecee3-d145-4751-a245-086223684759">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6e1df16e-59dd-4f42-b5e6-7553d78c14b5">
+              <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+              <ColumnID>ID_MatHang</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5f81675a-765c-418e-8600-98b8bb9a5ab2">
+          <ID>Tong Don</ID>
+          <Name>Tong Don</Name>
+          <Source dwd:design-time-name="65562784-ede9-4fc3-9239-4fccc3666536">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ace19ea3-2253-40a4-9313-1226f1d5c312">
+              <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+              <ColumnID>TongDon</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d926b6f8-da1b-4a0d-9834-74061a571609">
+          <ID>Tong Doanh Thu</ID>
+          <Name>Tong Doanh Thu</Name>
+          <Source dwd:design-time-name="2ed22a12-9683-4ae4-8d3f-0104b6d2d117">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b02e6cf4-4113-4383-b8ee-8c1ad65550bf">
+              <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+              <ColumnID>TongDoanhThu</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="420596e2-1953-4361-90f7-b006c526619e">
+          <CubeDimensionID>Cuboid DH Thoi Gian Khach Hang Mat Hang</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d70927df-91c1-4966-b030-b5b63ab4ae15">
+              <AttributeID>ID Thoi Gian</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6dc406d6-b3f2-46d0-b8f7-a74a03cd931a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c58e92dd-a7fb-4cf8-b415-c88a7795f1f3">
+                    <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+                    <ColumnID>ID_ThoiGian</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="f9a39947-1657-4e30-8b53-e6117aaed7ba">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="89a1327e-c692-42b3-8a88-20e5556a4ac6">
+                    <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+                    <ColumnID>ID_KhachHang</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="5db6c1cd-1c6b-405a-af3c-aa9e29ad90fd">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="47b3c94e-3002-4052-a049-19f63626a527">
+                    <TableID>dbo_Cuboid_DH_ThoiGian_KhachHang_MatHang</TableID>
+                    <ColumnID>ID_MatHang</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="cfad3994-2c46-4d01-b5de-ae4d92a06c24">
+    <DataSourceViewID>Order DW 1</DataSourceViewID>
+  </Source>
+</Cube>

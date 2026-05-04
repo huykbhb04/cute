@@ -1,0 +1,197 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="401bb967-ee62-4330-846a-897cc68191ad" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Order DW 1 58</ID>
+  <Name>Cuboid TK Time Ngay Store Ma Cua Hang</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-13296" scrolltop="-6509" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="29633" y="16166" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Cuboid_TK_Time_Ngay_Store_MaCuaHang" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="3149" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00004d0c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-13296</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6509</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="9b1a5ffb-373d-4b63-b606-098ba2e70ba1">
+      <ID>Cuboid TK Time Ngay Store Ma Cua Hang</ID>
+      <Name>Cuboid TK Time Ngay Store Ma Cua Hang</Name>
+      <DimensionID>Cuboid TK Time Ngay Store Ma Cua Hang</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="319fde1c-5dae-4669-a09f-a569218b4303">
+          <AttributeID>Nam</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="150c3b6e-2350-4ee7-bfe6-013cd04565cc">
+      <ID>Cuboid TK Time Ngay Store Ma Cua Hang</ID>
+      <Name>Cuboid TK Time Ngay Store Ma Cua Hang</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="1e49c643-55df-4599-ad01-aa349117ed40">
+          <ID>Nam</ID>
+          <Name>Nam</Name>
+          <Source dwd:design-time-name="8073f2dc-b873-46dd-871c-5926a0bc7260">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="645c7e5e-0efc-45d4-b2af-12b4647ef6e4">
+              <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+              <ColumnID>Nam</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="10ebd5d8-426a-4080-8bb1-ecd851ee5e01">
+          <ID>Thang</ID>
+          <Name>Thang</Name>
+          <Source dwd:design-time-name="bfb614de-5fc3-44ae-a255-86475ec5660c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="86cfbf5a-3b79-4ca1-90e7-7c5b5813fb35">
+              <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+              <ColumnID>Thang</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="85beca51-5b58-4ec6-9adb-4a306cc1c2ed">
+          <ID>Ngay</ID>
+          <Name>Ngay</Name>
+          <Source dwd:design-time-name="c382e7b2-3215-4309-b97f-4be6d976488b">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e6b172f7-6175-466a-b513-4dfa17aa9b5e">
+              <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+              <ColumnID>Ngay</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c2b3b725-9b7e-424f-bb99-c0bf385c0f07">
+          <ID>Ma Cua Hang</ID>
+          <Name>Ma Cua Hang</Name>
+          <Source dwd:design-time-name="4b8d47e1-031c-4b9f-9530-badb5d91a503">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0751b798-6008-435f-8016-0030feac06bd">
+              <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+              <ColumnID>MaCuaHang</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="67fdc6a0-b463-43bf-9f09-acf0fd534b1f">
+          <ID>Tong Ton</ID>
+          <Name>Tong Ton</Name>
+          <Source dwd:design-time-name="19f84cbb-e2c0-4c6c-a481-fea49dfbd9a2">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="bccaccef-293f-4c65-8732-b0bfcd9eb97a">
+              <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+              <ColumnID>TongTon</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="aeb9bb56-d34c-45d7-b488-a44f6354e0a7">
+          <CubeDimensionID>Cuboid TK Time Ngay Store Ma Cua Hang</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a79dedb1-9fad-4582-ba2a-16fd9a09e009">
+              <AttributeID>Nam</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e459a2b3-4173-46bd-9e44-08dd7fef6b02">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5daf4450-a73d-4613-9748-47ff87a4587c">
+                    <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+                    <ColumnID>Nam</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="ac375155-c310-42d1-92f3-12269a6e6c8b">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="499be627-6c0c-4a43-8985-c8af1dc811d9">
+                    <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+                    <ColumnID>Thang</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="cdf2ddec-1ff8-439e-af4c-268c58e8b8b8">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ee2ab5e7-140a-484e-b175-a5574b57ac4d">
+                    <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+                    <ColumnID>Ngay</ColumnID>
+                  </Source>
+                </KeyColumn>
+                <KeyColumn dwd:design-time-name="db5575c9-af42-4837-9d34-d44c984ecf88">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6826fde1-d177-4716-a65d-addd6574945f">
+                    <TableID>dbo_Cuboid_TK_Time_Ngay_Store_MaCuaHang</TableID>
+                    <ColumnID>MaCuaHang</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="ace87d1f-d4f5-4530-bcb4-e802103be8da">
+    <DataSourceViewID>Order DW 1</DataSourceViewID>
+  </Source>
+</Cube>

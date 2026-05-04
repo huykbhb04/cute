@@ -1,0 +1,1000 @@
+﻿<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <ProductVersion>16.0.21152.0</ProductVersion>
+  <SchemaVersion>9.0.2.10</SchemaVersion>
+  <State>$base64$PFNvdXJjZUNvbnRyb2xJbmZvIHhtbG5zOnhzZD0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEiIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zOmRkbDI9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDAzL2VuZ2luZS8yIiB4bWxuczpkZGwyXzI9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDAzL2VuZ2luZS8yLzIiIHhtbG5zOmRkbDEwMF8xMDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDA4L2VuZ2luZS8xMDAvMTAwIiB4bWxuczpkZGwyMDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDEwL2VuZ2luZS8yMDAiIHhtbG5zOmRkbDIwMF8yMDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDEwL2VuZ2luZS8yMDAvMjAwIiB4bWxuczpkZGwzMDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDExL2VuZ2luZS8zMDAiIHhtbG5zOmRkbDMwMF8zMDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDExL2VuZ2luZS8zMDAvMzAwIiB4bWxuczpkZGw0MDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDEyL2VuZ2luZS80MDAiIHhtbG5zOmRkbDQwMF80MDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDEyL2VuZ2luZS80MDAvNDAwIiB4bWxuczpkZGw1MDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDEzL2VuZ2luZS81MDAiIHhtbG5zOmRkbDUwMF81MDA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYW5hbHlzaXNzZXJ2aWNlcy8yMDEzL2VuZ2luZS81MDAvNTAwIiB4bWxuczpkd2Q9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vRGF0YVdhcmVob3VzZS9EZXNpZ25lci8xLjAiPg0KICA8RW5hYmxlZD5mYWxzZTwvRW5hYmxlZD4NCiAgPFByb2plY3ROYW1lPjwvUHJvamVjdE5hbWU+DQogIDxBdXhQYXRoPjwvQXV4UGF0aD4NCiAgPExvY2FsUGF0aD48L0xvY2FsUGF0aD4NCiAgPFByb3ZpZGVyPjwvUHJvdmlkZXI+DQo8L1NvdXJjZUNvbnRyb2xJbmZvPg==</State>
+  <Database>
+    <Name>cute.database</Name>
+    <FullPath>cute.database</FullPath>
+  </Database>
+  <Cubes>
+    <ProjectItem>
+      <Name>Order DW.cube</Name>
+      <FullPath>Order DW.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Order DW.partitions</Name>
+          <FullPath>Order DW.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Cua Hang Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Cua Hang Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Cua Hang Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Cua Hang Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Khach Hang Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Khach Hang Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Khach Hang Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Cua Hang Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Khach Hang Cua Hang Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Khach Hang Cua Hang Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Khach Hang Cua Hang Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Ma KH.cube</Name>
+      <FullPath>Cuboid DH Khach Hang Ma KH.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Khach Hang Ma KH.partitions</Name>
+          <FullPath>Cuboid DH Khach Hang Ma KH.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Khach Hang Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Khach Hang Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Khach Hang Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Mat Hang Ma MH.cube</Name>
+      <FullPath>Cuboid DH Mat Hang Ma MH.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Mat Hang Ma MH.partitions</Name>
+          <FullPath>Cuboid DH Mat Hang Ma MH.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Bang Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Store Bang Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Store Bang Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Store Bang Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Store Ma Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Store Ma Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Store Ma Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Cua Hang Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Store Ma Cua Hang Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Store Ma Cua Hang Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Store Ma Cua Hang Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid DH Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid DH Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Thanh Pho Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Store Ma Thanh Pho Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Store Ma Thanh Pho Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Store Ma Thanh Pho Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Thanh Pho Loai Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Store Ma Thanh Pho Loai Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Store Ma Thanh Pho Loai Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Store Ma Thanh Pho Loai Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Cua Hang Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian Cua Hang Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian Cua Hang Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian Cua Hang Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Khach Hang Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian Khach Hang Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian Khach Hang Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian Khach Hang Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Khach Hang Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian Khach Hang Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian Khach Hang Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian Khach Hang Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Mat Hang.cube</Name>
+      <FullPath>Cuboid DH Thoi Gian Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Thoi Gian Mat Hang.partitions</Name>
+          <FullPath>Cuboid DH Thoi Gian Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Full Date Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Full Date Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Full Date Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Full Date Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Full Date Store Ma Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Time Full Date Store Ma Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Full Date Store Ma Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Full Date Store Ma Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Full Date Store Ma Cua Hang Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Full Date Store Ma Cua Hang Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Full Date Store Ma Cua Hang Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Full Date Store Ma Cua Hang Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Nam Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Nam Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Nam Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Loai Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Nam Loai Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Nam Loai Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Nam Loai Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Store Bang.cube</Name>
+      <FullPath>Cuboid DH Time Nam Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Nam Store Bang.partitions</Name>
+          <FullPath>Cuboid DH Time Nam Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Store Bang Loai Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Nam Store Bang Loai Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Nam Store Bang Loai Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Nam Store Bang Loai Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid DH Time Nam Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Nam Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid DH Time Nam Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Ngay.cube</Name>
+      <FullPath>Cuboid DH Time Ngay.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Ngay.partitions</Name>
+          <FullPath>Cuboid DH Time Ngay.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Ngay Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Ngay Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Ngay Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Ngay Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Ngay Store Ma Cua Hang.cube</Name>
+      <FullPath>Cuboid DH Time Ngay Store Ma Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Ngay Store Ma Cua Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Ngay Store Ma Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy.cube</Name>
+      <FullPath>Cuboid DH Time Quy.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Quy.partitions</Name>
+          <FullPath>Cuboid DH Time Quy.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Quy Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Quy Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Quy Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy Store Bang.cube</Name>
+      <FullPath>Cuboid DH Time Quy Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Quy Store Bang.partitions</Name>
+          <FullPath>Cuboid DH Time Quy Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid DH Time Quy Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Quy Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid DH Time Quy Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang.cube</Name>
+      <FullPath>Cuboid DH Time Thang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Thang.partitions</Name>
+          <FullPath>Cuboid DH Time Thang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Thang Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Thang Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Thang Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Store Bang.cube</Name>
+      <FullPath>Cuboid DH Time Thang Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Thang Store Bang.partitions</Name>
+          <FullPath>Cuboid DH Time Thang Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid DH Time Thang Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Thang Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid DH Time Thang Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Store Ma Thanh Pho Loai Khach Hang.cube</Name>
+      <FullPath>Cuboid DH Time Thang Store Ma Thanh Pho Loai Khach Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid DH Time Thang Store Ma Thanh Pho Loai Khach Hang.partitions</Name>
+          <FullPath>Cuboid DH Time Thang Store Ma Thanh Pho Loai Khach Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Base.cube</Name>
+      <FullPath>Cuboid TK Base.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Base.partitions</Name>
+          <FullPath>Cuboid TK Base.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Cua Hang 1.cube</Name>
+      <FullPath>Cuboid TK Cua Hang 1.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Cua Hang 1.partitions</Name>
+          <FullPath>Cuboid TK Cua Hang 1.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Cua Hang Mat Hang.cube</Name>
+      <FullPath>Cuboid TK Cua Hang Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Cua Hang Mat Hang.partitions</Name>
+          <FullPath>Cuboid TK Cua Hang Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Mat Hang.cube</Name>
+      <FullPath>Cuboid TK Mat Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Mat Hang.partitions</Name>
+          <FullPath>Cuboid TK Mat Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Store Bang.cube</Name>
+      <FullPath>Cuboid TK Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Store Bang.partitions</Name>
+          <FullPath>Cuboid TK Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Store Ma Cua Hang.cube</Name>
+      <FullPath>Cuboid TK Store Ma Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Store Ma Cua Hang.partitions</Name>
+          <FullPath>Cuboid TK Store Ma Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid TK Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid TK Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Thoi Gian.cube</Name>
+      <FullPath>Cuboid TK Thoi Gian.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Thoi Gian.partitions</Name>
+          <FullPath>Cuboid TK Thoi Gian.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Thoi Gian Cua Hang.cube</Name>
+      <FullPath>Cuboid TK Thoi Gian Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Thoi Gian Cua Hang.partitions</Name>
+          <FullPath>Cuboid TK Thoi Gian Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK TG MH.cube</Name>
+      <FullPath>Cuboid TK TG MH.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK TG MH.partitions</Name>
+          <FullPath>Cuboid TK TG MH.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Full Date.cube</Name>
+      <FullPath>Cuboid TK Time Full Date.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Full Date.partitions</Name>
+          <FullPath>Cuboid TK Time Full Date.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Full Date Store Ma Cua Hang.cube</Name>
+      <FullPath>Cuboid TK Time Full Date Store Ma Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Full Date Store Ma Cua Hang.partitions</Name>
+          <FullPath>Cuboid TK Time Full Date Store Ma Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Nam.cube</Name>
+      <FullPath>Cuboid TK Time Nam.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Nam.partitions</Name>
+          <FullPath>Cuboid TK Time Nam.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Nam Store Bang.cube</Name>
+      <FullPath>Cuboid TK Time Nam Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Nam Store Bang.partitions</Name>
+          <FullPath>Cuboid TK Time Nam Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Nam Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid TK Time Nam Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Nam Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid TK Time Nam Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Ngay.cube</Name>
+      <FullPath>Cuboid TK Time Ngay.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Ngay.partitions</Name>
+          <FullPath>Cuboid TK Time Ngay.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Ngay Store Ma Cua Hang.cube</Name>
+      <FullPath>Cuboid TK Time Ngay Store Ma Cua Hang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Ngay Store Ma Cua Hang.partitions</Name>
+          <FullPath>Cuboid TK Time Ngay Store Ma Cua Hang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Quy.cube</Name>
+      <FullPath>Cuboid TK Time Quy.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Quy.partitions</Name>
+          <FullPath>Cuboid TK Time Quy.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Quy Store Bang.cube</Name>
+      <FullPath>Cuboid TK Time Quy Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Quy Store Bang.partitions</Name>
+          <FullPath>Cuboid TK Time Quy Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Quy Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid TK Time Quy Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Quy Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid TK Time Quy Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Thang.cube</Name>
+      <FullPath>Cuboid TK Time Thang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Thang.partitions</Name>
+          <FullPath>Cuboid TK Time Thang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Thang Store Bang.cube</Name>
+      <FullPath>Cuboid TK Time Thang Store Bang.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Thang Store Bang.partitions</Name>
+          <FullPath>Cuboid TK Time Thang Store Bang.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Thang Store Ma Thanh Pho.cube</Name>
+      <FullPath>Cuboid TK Time Thang Store Ma Thanh Pho.cube</FullPath>
+      <Dependencies>
+        <ProjectItem>
+          <Name>Cuboid TK Time Thang Store Ma Thanh Pho.partitions</Name>
+          <FullPath>Cuboid TK Time Thang Store Ma Thanh Pho.partitions</FullPath>
+        </ProjectItem>
+      </Dependencies>
+    </ProjectItem>
+  </Cubes>
+  <Dimensions>
+    <ProjectItem>
+      <Name>Dim Cua Hang.dim</Name>
+      <FullPath>Dim Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Dim Thoi Gian.dim</Name>
+      <FullPath>Dim Thoi Gian.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Dim Mat Hang.dim</Name>
+      <FullPath>Dim Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Dim Khach Hang.dim</Name>
+      <FullPath>Dim Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Cua Hang Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Cua Hang Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Khach Hang Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Cua Hang Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Khach Hang Cua Hang Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Ma KH.dim</Name>
+      <FullPath>Cuboid DH Khach Hang Ma KH.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Khach Hang Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Khach Hang Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Mat Hang Ma MH.dim</Name>
+      <FullPath>Cuboid DH Mat Hang Ma MH.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Bang Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Store Bang Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Store Ma Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Cua Hang Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Store Ma Cua Hang Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid DH Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Thanh Pho Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Store Ma Thanh Pho Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Store Ma Thanh Pho Loai Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Store Ma Thanh Pho Loai Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Cua Hang Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian Cua Hang Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Khach Hang Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian Khach Hang Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Khach Hang Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian Khach Hang Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Thoi Gian Mat Hang.dim</Name>
+      <FullPath>Cuboid DH Thoi Gian Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Full Date Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Full Date Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Full Date Store Ma Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Time Full Date Store Ma Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Full Date Store Ma Cua Hang Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Full Date Store Ma Cua Hang Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Nam Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Loai Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Nam Loai Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Store Bang.dim</Name>
+      <FullPath>Cuboid DH Time Nam Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Store Bang Loai Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Nam Store Bang Loai Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Nam Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid DH Time Nam Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Ngay.dim</Name>
+      <FullPath>Cuboid DH Time Ngay.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Ngay Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Ngay Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Ngay Store Ma Cua Hang.dim</Name>
+      <FullPath>Cuboid DH Time Ngay Store Ma Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy.dim</Name>
+      <FullPath>Cuboid DH Time Quy.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Quy Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy Store Bang.dim</Name>
+      <FullPath>Cuboid DH Time Quy Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Quy Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid DH Time Quy Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang.dim</Name>
+      <FullPath>Cuboid DH Time Thang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Thang Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Store Bang.dim</Name>
+      <FullPath>Cuboid DH Time Thang Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid DH Time Thang Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid DH Time Thang Store Ma Thanh Pho Loai Khach Hang.dim</Name>
+      <FullPath>Cuboid DH Time Thang Store Ma Thanh Pho Loai Khach Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Base.dim</Name>
+      <FullPath>Cuboid TK Base.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Cua Hang 1.dim</Name>
+      <FullPath>Cuboid TK Cua Hang 1.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Cua Hang Mat Hang.dim</Name>
+      <FullPath>Cuboid TK Cua Hang Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Mat Hang.dim</Name>
+      <FullPath>Cuboid TK Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Store Bang.dim</Name>
+      <FullPath>Cuboid TK Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Store Ma Cua Hang.dim</Name>
+      <FullPath>Cuboid TK Store Ma Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid TK Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Thoi Gian.dim</Name>
+      <FullPath>Cuboid TK Thoi Gian.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Thoi Gian Cua Hang.dim</Name>
+      <FullPath>Cuboid TK Thoi Gian Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Thoi Gian Mat Hang.dim</Name>
+      <FullPath>Cuboid TK Thoi Gian Mat Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Full Date.dim</Name>
+      <FullPath>Cuboid TK Time Full Date.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Full Date Store Ma Cua Hang.dim</Name>
+      <FullPath>Cuboid TK Time Full Date Store Ma Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Nam.dim</Name>
+      <FullPath>Cuboid TK Time Nam.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Nam Store Bang.dim</Name>
+      <FullPath>Cuboid TK Time Nam Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Nam Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid TK Time Nam Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Ngay.dim</Name>
+      <FullPath>Cuboid TK Time Ngay.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Ngay Store Ma Cua Hang.dim</Name>
+      <FullPath>Cuboid TK Time Ngay Store Ma Cua Hang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Quy.dim</Name>
+      <FullPath>Cuboid TK Time Quy.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Quy Store Bang.dim</Name>
+      <FullPath>Cuboid TK Time Quy Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Quy Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid TK Time Quy Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Thang.dim</Name>
+      <FullPath>Cuboid TK Time Thang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Thang Store Bang.dim</Name>
+      <FullPath>Cuboid TK Time Thang Store Bang.dim</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Cuboid TK Time Thang Store Ma Thanh Pho.dim</Name>
+      <FullPath>Cuboid TK Time Thang Store Ma Thanh Pho.dim</FullPath>
+    </ProjectItem>
+  </Dimensions>
+  <DataSources>
+    <ProjectItem>
+      <Name>Order DW.ds</Name>
+      <FullPath>Order DW.ds</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Order DW 1.ds</Name>
+      <FullPath>Order DW 1.ds</FullPath>
+    </ProjectItem>
+  </DataSources>
+  <DataSourceViews>
+    <ProjectItem>
+      <Name>Order DW.dsv</Name>
+      <FullPath>Order DW.dsv</FullPath>
+    </ProjectItem>
+    <ProjectItem>
+      <Name>Order DW 1.dsv</Name>
+      <FullPath>Order DW 1.dsv</FullPath>
+    </ProjectItem>
+  </DataSourceViews>
+  <Configurations>
+    <Configuration>
+      <Name>Development</Name>
+      <Options>
+        <ConnectionMappings>
+          <ConfigurationSetting>
+            <Id>Order DW</Id>
+            <Name>Order DW</Name>
+            <Value xsi:type="xsd:string">Provider=MSOLEDBSQL.1;Data Source=localhost;Integrated Security=SSPI;Initial Catalog=OrderDW</Value>
+          </ConfigurationSetting>
+          <ConfigurationSetting>
+            <Id>Order DW 1</Id>
+            <Name>Order DW 1</Name>
+            <Value xsi:type="xsd:string">Provider=MSOLEDBSQL.1;Data Source=localhost;Integrated Security=SSPI;Initial Catalog=OrderDW</Value>
+          </ConfigurationSetting>
+        </ConnectionMappings>
+        <ConnectionSecurityMappings>
+          <ConfigurationSetting>
+            <Id>Order DW</Id>
+            <Name>Order DW</Name>
+            <Value xsi:type="xsd:int">0</Value>
+          </ConfigurationSetting>
+          <ConfigurationSetting>
+            <Id>Order DW 1</Id>
+            <Name>Order DW 1</Name>
+            <Value xsi:type="xsd:int">0</Value>
+          </ConfigurationSetting>
+        </ConnectionSecurityMappings>
+      </Options>
+    </Configuration>
+  </Configurations>
+</Project>
